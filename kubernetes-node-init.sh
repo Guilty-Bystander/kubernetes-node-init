@@ -1,5 +1,5 @@
 #! /bin/bash
-#This script sets up and install and initiates Kubernetes cluster master node.
+#This script sets up and install and initiates Kubernetes cluster worker node.
 sudo swapoff -a
 sudo apt install docker.io -y
 sudo apt-get install -y apt-transport-https ca-certificates curl gpg
